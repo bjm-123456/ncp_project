@@ -1,4 +1,4 @@
-<%@page import="com.smhrd.member.dto.Member" %>
+
    <%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
 
       <%-- JSTL : 자바코드를 활용할 수 있게끔 만들어진, 커스텀 태그 라이브러리 --%>
